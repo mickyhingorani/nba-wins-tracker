@@ -272,6 +272,13 @@
       "Ryall": 2,
       "Pete": 2,
       "Unpicked": 0
+    },
+    "2026-11-28": {
+      "Pablo": 1,
+      "Micky": 1,
+      "Ryall": 1,
+      "Pete": 1,
+      "Unpicked": 1
     }
   },
   "players": [
@@ -906,6 +913,20 @@
         0
       ],
       "Ryall|Pete": [
+        0,
+        1
+      ]
+    },
+    "2026-11-28": {
+      "Pablo|Micky": [
+        1,
+        1
+      ],
+      "Micky|Ryall": [
+        0,
+        1
+      ],
+      "Micky|Pete": [
         0,
         1
       ]
