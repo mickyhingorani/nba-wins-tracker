@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated": "2026-11-29T18:51:05+00:00",
+  "updated": "2026-11-30T09:40:14+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
-      "wins": 79,
-      "losses": 55,
+      "wins": 81,
+      "losses": 57,
       "teams": [
         {
           "abbr": "HOU",
@@ -24,7 +24,7 @@
           "short": "Grizzlies",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
           "wins": 15,
-          "losses": 5,
+          "losses": 6,
           "color": "#5d76a9",
           "alt": "#12173f"
         },
@@ -33,7 +33,7 @@
           "name": "Atlanta Hawks",
           "short": "Hawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-          "wins": 12,
+          "wins": 13,
           "losses": 6,
           "color": "#c8102e",
           "alt": "#fdb927"
@@ -43,7 +43,7 @@
           "name": "Miami Heat",
           "short": "Heat",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-          "wins": 11,
+          "wins": 12,
           "losses": 7,
           "color": "#98002e",
           "alt": "#000000"
@@ -64,7 +64,7 @@
           "short": "Suns",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
           "wins": 9,
-          "losses": 9,
+          "losses": 10,
           "color": "#29127a",
           "alt": "#e56020"
         },
@@ -82,15 +82,15 @@
     },
     {
       "name": "Pete",
-      "wins": 71,
-      "losses": 61,
+      "wins": 73,
+      "losses": 65,
       "teams": [
         {
           "abbr": "MIN",
           "name": "Minnesota Timberwolves",
           "short": "Timberwolves",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-          "wins": 14,
+          "wins": 15,
           "losses": 6,
           "color": "#266092",
           "alt": "#79bc43"
@@ -100,7 +100,7 @@
           "name": "Portland Trail Blazers",
           "short": "Trail Blazers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-          "wins": 13,
+          "wins": 14,
           "losses": 6,
           "color": "#e03a3e",
           "alt": "#000000"
@@ -111,7 +111,7 @@
           "short": "Pistons",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "wins": 12,
-          "losses": 6,
+          "losses": 7,
           "color": "#1d428a",
           "alt": "#c8102e"
         },
@@ -121,7 +121,7 @@
           "short": "Knicks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
           "wins": 12,
-          "losses": 7,
+          "losses": 8,
           "color": "#1d428a",
           "alt": "#f58426"
         },
@@ -131,7 +131,7 @@
           "short": "Cavaliers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "wins": 9,
-          "losses": 10,
+          "losses": 11,
           "color": "#860038",
           "alt": "#bc945c"
         },
@@ -151,7 +151,7 @@
           "short": "Clippers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
           "wins": 4,
-          "losses": 14,
+          "losses": 15,
           "color": "#12173f",
           "alt": "#c8102e"
         }
@@ -159,15 +159,15 @@
     },
     {
       "name": "Micky",
-      "wins": 68,
-      "losses": 68,
+      "wins": 70,
+      "losses": 69,
       "teams": [
         {
           "abbr": "SA",
           "name": "San Antonio Spurs",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-          "wins": 16,
+          "wins": 17,
           "losses": 4,
           "color": "#000000",
           "alt": "#c4ced4"
@@ -197,7 +197,7 @@
           "name": "Orlando Magic",
           "short": "Magic",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-          "wins": 8,
+          "wins": 9,
           "losses": 10,
           "color": "#0150b5",
           "alt": "#9ca0a3"
@@ -218,7 +218,7 @@
           "short": "Pelicans",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
           "wins": 6,
-          "losses": 14,
+          "losses": 15,
           "color": "#0a2240",
           "alt": "#b4975a"
         },
@@ -236,15 +236,15 @@
     },
     {
       "name": "Ryall",
-      "wins": 63,
-      "losses": 68,
+      "wins": 67,
+      "losses": 70,
       "teams": [
         {
           "abbr": "LAL",
           "name": "Los Angeles Lakers",
           "short": "Lakers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-          "wins": 15,
+          "wins": 16,
           "losses": 4,
           "color": "#552583",
           "alt": "#fdb927"
@@ -255,7 +255,7 @@
           "short": "Celtics",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
           "wins": 12,
-          "losses": 7,
+          "losses": 8,
           "color": "#008348",
           "alt": "#ffffff"
         },
@@ -265,7 +265,7 @@
           "short": "Nuggets",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
           "wins": 11,
-          "losses": 6,
+          "losses": 7,
           "color": "#0e2240",
           "alt": "#fec524"
         },
@@ -274,7 +274,7 @@
           "name": "Golden State Warriors",
           "short": "Warriors",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 9,
           "color": "#fdb927",
           "alt": "#1d428a"
@@ -284,7 +284,7 @@
           "name": "Toronto Raptors",
           "short": "Raptors",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-          "wins": 7,
+          "wins": 8,
           "losses": 11,
           "color": "#d91244",
           "alt": "#000000"
@@ -304,7 +304,7 @@
           "name": "Utah Jazz",
           "short": "Jazz",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-          "wins": 3,
+          "wins": 4,
           "losses": 17,
           "color": "#4e008e",
           "alt": "#79a3dc"
@@ -314,7 +314,7 @@
   ],
   "unpicked": {
     "wins": 5,
-    "losses": 34,
+    "losses": 35,
     "teams": [
       {
         "abbr": "MIL",
@@ -332,7 +332,7 @@
         "short": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
         "wins": 2,
-        "losses": 16,
+        "losses": 17,
         "color": "#5a2d81",
         "alt": "#6a7a82"
       }
