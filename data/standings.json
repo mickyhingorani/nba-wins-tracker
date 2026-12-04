@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-03T12:51:30+00:00",
+  "updated": "2026-12-04T09:40:14+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
-      "wins": 86,
-      "losses": 64,
+      "wins": 87,
+      "losses": 65,
       "teams": [
         {
           "abbr": "HOU",
@@ -33,7 +33,7 @@
           "name": "Miami Heat",
           "short": "Heat",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-          "wins": 13,
+          "wins": 14,
           "losses": 7,
           "color": "#98002e",
           "alt": "#000000"
@@ -74,7 +74,7 @@
           "short": "Wizards",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
           "wins": 7,
-          "losses": 14,
+          "losses": 15,
           "color": "#e31837",
           "alt": "#002b5c"
         }
@@ -82,8 +82,8 @@
     },
     {
       "name": "Pete",
-      "wins": 79,
-      "losses": 70,
+      "wins": 81,
+      "losses": 71,
       "teams": [
         {
           "abbr": "MIN",
@@ -96,6 +96,16 @@
           "alt": "#79bc43"
         },
         {
+          "abbr": "POR",
+          "name": "Portland Trail Blazers",
+          "short": "Trail Blazers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+          "wins": 15,
+          "losses": 7,
+          "color": "#e03a3e",
+          "alt": "#000000"
+        },
+        {
           "abbr": "DET",
           "name": "Detroit Pistons",
           "short": "Pistons",
@@ -104,16 +114,6 @@
           "losses": 7,
           "color": "#1d428a",
           "alt": "#c8102e"
-        },
-        {
-          "abbr": "POR",
-          "name": "Portland Trail Blazers",
-          "short": "Trail Blazers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-          "wins": 14,
-          "losses": 7,
-          "color": "#e03a3e",
-          "alt": "#000000"
         },
         {
           "abbr": "NY",
@@ -130,7 +130,7 @@
           "name": "Cleveland Cavaliers",
           "short": "Cavaliers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-          "wins": 9,
+          "wins": 10,
           "losses": 12,
           "color": "#860038",
           "alt": "#bc945c"
@@ -141,7 +141,7 @@
           "short": "Bulls",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "wins": 8,
-          "losses": 12,
+          "losses": 13,
           "color": "#ce1141",
           "alt": "#000000"
         },
@@ -237,7 +237,7 @@
     {
       "name": "Ryall",
       "wins": 72,
-      "losses": 77,
+      "losses": 78,
       "teams": [
         {
           "abbr": "LAL",
@@ -305,7 +305,7 @@
           "short": "Jazz",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
           "wins": 5,
-          "losses": 17,
+          "losses": 18,
           "color": "#4e008e",
           "alt": "#79a3dc"
         }
