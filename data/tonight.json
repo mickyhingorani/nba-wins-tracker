@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T19:25:57+00:00",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T09:40:14+00:00",
   "games": [
     {
-      "start": "2026-12-05T00:00Z",
+      "start": "2026-12-06T00:30Z",
       "final": false,
       "state": "pre",
-      "status": "12/4 - 7:00 PM EST",
+      "status": "12/5 - 7:30 PM EST",
       "away": {
-        "abbr": "PHI",
-        "name": "Philadelphia 76ers",
-        "short": "76ers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "abbr": "BOS",
+        "name": "Boston Celtics",
+        "short": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "score": null,
         "winner": false,
-        "record": "18-5",
-        "owner": "Micky",
-        "color": "#1d428a",
-        "alt": "#e01234"
+        "record": "14-8",
+        "owner": "Ryall",
+        "color": "#008348",
+        "alt": "#ffffff"
       },
       "home": {
-        "abbr": "ATL",
-        "name": "Atlanta Hawks",
-        "short": "Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "abbr": "DET",
+        "name": "Detroit Pistons",
+        "short": "Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "score": null,
         "winner": false,
-        "record": "13-8",
-        "owner": "Pablo",
-        "color": "#c8102e",
-        "alt": "#fdb927"
+        "record": "14-7",
+        "owner": "Pete",
+        "color": "#1d428a",
+        "alt": "#c8102e"
       }
     },
     {
-      "start": "2026-12-05T02:30Z",
+      "start": "2026-12-06T03:00Z",
       "final": false,
       "state": "pre",
-      "status": "12/4 - 9:30 PM EST",
+      "status": "12/5 - 10:00 PM EST",
       "away": {
-        "abbr": "SA",
-        "name": "San Antonio Spurs",
-        "short": "Spurs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "abbr": "MEM",
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": null,
         "winner": false,
-        "record": "18-5",
-        "owner": "Micky",
-        "color": "#000000",
-        "alt": "#c4ced4"
+        "record": "15-8",
+        "owner": "Pablo",
+        "color": "#5d76a9",
+        "alt": "#12173f"
       },
       "home": {
-        "abbr": "DAL",
-        "name": "Dallas Mavericks",
-        "short": "Mavericks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "abbr": "POR",
+        "name": "Portland Trail Blazers",
+        "short": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "score": null,
         "winner": false,
-        "record": "12-9",
-        "owner": "Micky",
-        "color": "#0064b1",
-        "alt": "#bbc4ca"
+        "record": "15-7",
+        "owner": "Pete",
+        "color": "#e03a3e",
+        "alt": "#000000"
       }
     }
   ]

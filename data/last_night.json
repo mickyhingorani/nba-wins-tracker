@@ -1,114 +1,84 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-04T19:25:57+00:00",
+  "date": "2026-12-04",
+  "updated": "2026-12-05T09:40:14+00:00",
   "games": [
     {
-      "start": "2026-12-04T00:30Z",
+      "start": "2026-12-05T00:00Z",
       "final": true,
       "state": "post",
       "status": "Final",
       "away": {
-        "abbr": "WSH",
-        "name": "Washington Wizards",
-        "short": "Wizards",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 121,
+        "abbr": "PHI",
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "score": 98,
         "winner": false,
-        "record": "7-15",
-        "owner": "Pablo",
-        "color": "#e31837",
-        "alt": "#002b5c"
+        "record": "18-6",
+        "owner": "Micky",
+        "color": "#1d428a",
+        "alt": "#e01234"
       },
       "home": {
-        "abbr": "MIA",
-        "name": "Miami Heat",
-        "short": "Heat",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 125,
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "short": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "score": 107,
         "winner": true,
-        "record": "14-7",
+        "record": "14-8",
         "owner": "Pablo",
-        "color": "#98002e",
-        "alt": "#000000"
+        "color": "#c8102e",
+        "alt": "#fdb927"
       }
     },
     {
-      "start": "2026-12-04T01:00Z",
+      "start": "2026-12-05T02:30Z",
       "final": true,
       "state": "post",
       "status": "Final",
       "away": {
-        "abbr": "CLE",
-        "name": "Cleveland Cavaliers",
-        "short": "Cavaliers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "score": 116,
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "short": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "score": 129,
         "winner": true,
-        "record": "10-12",
-        "owner": "Pete",
-        "color": "#860038",
-        "alt": "#bc945c"
+        "record": "19-5",
+        "owner": "Micky",
+        "color": "#000000",
+        "alt": "#c4ced4"
       },
       "home": {
-        "abbr": "CHI",
-        "name": "Chicago Bulls",
-        "short": "Bulls",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "score": 104,
+        "abbr": "DAL",
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "score": 122,
         "winner": false,
-        "record": "8-13",
-        "owner": "Pete",
-        "color": "#ce1141",
-        "alt": "#000000"
-      }
-    },
-    {
-      "start": "2026-12-04T03:00Z",
-      "final": true,
-      "state": "post",
-      "status": "Final",
-      "away": {
-        "abbr": "UTAH",
-        "name": "Utah Jazz",
-        "short": "Jazz",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 109,
-        "winner": false,
-        "record": "5-18",
-        "owner": "Ryall",
-        "color": "#4e008e",
-        "alt": "#79a3dc"
-      },
-      "home": {
-        "abbr": "POR",
-        "name": "Portland Trail Blazers",
-        "short": "Trail Blazers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 118,
-        "winner": true,
-        "record": "15-7",
-        "owner": "Pete",
-        "color": "#e03a3e",
-        "alt": "#000000"
+        "record": "12-10",
+        "owner": "Micky",
+        "color": "#0064b1",
+        "alt": "#bbc4ca"
       }
     }
   ],
   "haul": {
     "Pablo": {
       "wins": 1,
-      "losses": 1
+      "losses": 0
     },
     "Micky": {
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 2
     },
     "Ryall": {
       "wins": 0,
-      "losses": 1
+      "losses": 0
     },
     "Pete": {
-      "wins": 2,
-      "losses": 1
+      "wins": 0,
+      "losses": 0
     },
     "Unpicked": {
       "wins": 0,
