@@ -1,11 +1,11 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-05T18:56:28+00:00",
+  "updated": "2026-12-06T09:40:12+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
-      "wins": 88,
+      "wins": 89,
       "losses": 65,
       "teams": [
         {
@@ -23,7 +23,7 @@
           "name": "Memphis Grizzlies",
           "short": "Grizzlies",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-          "wins": 15,
+          "wins": 16,
           "losses": 8,
           "color": "#5d76a9",
           "alt": "#12173f"
@@ -83,7 +83,7 @@
     {
       "name": "Pete",
       "wins": 81,
-      "losses": 71,
+      "losses": 73,
       "teams": [
         {
           "abbr": "MIN",
@@ -101,7 +101,7 @@
           "short": "Trail Blazers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
           "wins": 15,
-          "losses": 7,
+          "losses": 8,
           "color": "#e03a3e",
           "alt": "#000000"
         },
@@ -111,7 +111,7 @@
           "short": "Pistons",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "wins": 14,
-          "losses": 7,
+          "losses": 8,
           "color": "#1d428a",
           "alt": "#c8102e"
         },
@@ -236,7 +236,7 @@
     },
     {
       "name": "Ryall",
-      "wins": 72,
+      "wins": 73,
       "losses": 78,
       "teams": [
         {
@@ -254,7 +254,7 @@
           "name": "Boston Celtics",
           "short": "Celtics",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "wins": 14,
+          "wins": 15,
           "losses": 8,
           "color": "#008348",
           "alt": "#ffffff"
