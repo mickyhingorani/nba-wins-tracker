@@ -335,6 +335,13 @@
       "Ryall": 3,
       "Pete": 1,
       "Unpicked": 0
+    },
+    "2026-12-07": {
+      "Pablo": 0,
+      "Micky": 1,
+      "Ryall": 3,
+      "Pete": 0,
+      "Unpicked": 0
     }
   },
   "players": [
@@ -1097,6 +1104,20 @@
       "Pablo|Ryall": [
         0,
         1
+      ]
+    },
+    "2026-12-07": {
+      "Pablo|Micky": [
+        0,
+        1
+      ],
+      "Micky|Ryall": [
+        0,
+        2
+      ],
+      "Ryall|Pete": [
+        1,
+        0
       ]
     }
   }
