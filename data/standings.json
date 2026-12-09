@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-08T22:03:26+00:00",
+  "updated": "2026-12-09T09:40:13+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
       "wins": 91,
-      "losses": 68,
+      "losses": 70,
       "teams": [
         {
           "abbr": "HOU",
@@ -24,7 +24,7 @@
           "short": "Grizzlies",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
           "wins": 16,
-          "losses": 8,
+          "losses": 9,
           "color": "#5d76a9",
           "alt": "#12173f"
         },
@@ -44,7 +44,7 @@
           "short": "Hawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
           "wins": 14,
-          "losses": 8,
+          "losses": 9,
           "color": "#c8102e",
           "alt": "#fdb927"
         },
@@ -159,7 +159,7 @@
     },
     {
       "name": "Micky",
-      "wins": 81,
+      "wins": 82,
       "losses": 78,
       "teams": [
         {
@@ -167,7 +167,7 @@
           "name": "San Antonio Spurs",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-          "wins": 19,
+          "wins": 20,
           "losses": 5,
           "color": "#000000",
           "alt": "#c4ced4"
@@ -236,7 +236,7 @@
     },
     {
       "name": "Ryall",
-      "wins": 79,
+      "wins": 80,
       "losses": 78,
       "teams": [
         {
@@ -254,7 +254,7 @@
           "name": "Boston Celtics",
           "short": "Celtics",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "wins": 15,
+          "wins": 16,
           "losses": 8,
           "color": "#008348",
           "alt": "#ffffff"
