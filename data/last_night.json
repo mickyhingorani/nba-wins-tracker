@@ -1,79 +1,18 @@
 {
-  "date": "2026-12-08",
-  "updated": "2026-12-10T01:05:10+00:00",
-  "games": [
-    {
-      "start": "2026-12-09T00:00Z",
-      "final": true,
-      "state": "post",
-      "status": "Final",
-      "away": {
-        "abbr": "BOS",
-        "name": "Boston Celtics",
-        "short": "Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 111,
-        "winner": true,
-        "record": "16-8",
-        "owner": "Ryall",
-        "color": "#008348",
-        "alt": "#ffffff"
-      },
-      "home": {
-        "abbr": "ATL",
-        "name": "Atlanta Hawks",
-        "short": "Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 97,
-        "winner": false,
-        "record": "14-9",
-        "owner": "Pablo",
-        "color": "#c8102e",
-        "alt": "#fdb927"
-      }
-    },
-    {
-      "start": "2026-12-09T02:30Z",
-      "final": true,
-      "state": "post",
-      "status": "Final",
-      "away": {
-        "abbr": "SA",
-        "name": "San Antonio Spurs",
-        "short": "Spurs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 109,
-        "winner": true,
-        "record": "20-5",
-        "owner": "Micky",
-        "color": "#000000",
-        "alt": "#c4ced4"
-      },
-      "home": {
-        "abbr": "MEM",
-        "name": "Memphis Grizzlies",
-        "short": "Grizzlies",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 91,
-        "winner": false,
-        "record": "16-9",
-        "owner": "Pablo",
-        "color": "#5d76a9",
-        "alt": "#12173f"
-      }
-    }
-  ],
+  "date": "2026-12-09",
+  "updated": "2026-12-10T09:40:15+00:00",
+  "games": [],
   "haul": {
     "Pablo": {
       "wins": 0,
-      "losses": 2
+      "losses": 0
     },
     "Micky": {
-      "wins": 1,
+      "wins": 0,
       "losses": 0
     },
     "Ryall": {
-      "wins": 1,
+      "wins": 0,
       "losses": 0
     },
     "Pete": {
