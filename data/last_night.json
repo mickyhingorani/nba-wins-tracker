@@ -1,58 +1,268 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-13T02:17:03+00:00",
+  "date": "2026-12-12",
+  "updated": "2026-12-13T09:40:16+00:00",
   "games": [
     {
-      "start": "2026-12-12T01:00Z",
+      "start": "2026-12-12T22:00Z",
       "final": true,
       "state": "post",
       "status": "Final",
       "away": {
-        "abbr": "SA",
-        "name": "San Antonio Spurs",
-        "short": "Spurs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 84,
+        "abbr": "MIL",
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "score": 103,
         "winner": false,
-        "record": "",
-        "owner": "Micky",
-        "color": "#000000",
-        "alt": "#c4ced4"
+        "record": "5-21",
+        "owner": "Unpicked",
+        "color": "#00471b",
+        "alt": "#eee1c6"
       },
       "home": {
-        "abbr": "BOS",
-        "name": "Boston Celtics",
-        "short": "Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 94,
+        "abbr": "MEM",
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "score": 136,
         "winner": true,
-        "record": "",
+        "record": "17-9",
+        "owner": "Pablo",
+        "color": "#5d76a9",
+        "alt": "#12173f"
+      }
+    },
+    {
+      "start": "2026-12-13T00:00Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "CHA",
+        "name": "Charlotte Hornets",
+        "short": "Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "score": 96,
+        "winner": true,
+        "record": "6-17",
+        "owner": "Micky",
+        "color": "#008ca8",
+        "alt": "#1d1060"
+      },
+      "home": {
+        "abbr": "WSH",
+        "name": "Washington Wizards",
+        "short": "Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "score": 90,
+        "winner": false,
+        "record": "9-16",
+        "owner": "Pablo",
+        "color": "#e31837",
+        "alt": "#002b5c"
+      }
+    },
+    {
+      "start": "2026-12-13T00:30Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "ORL",
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "score": 118,
+        "winner": true,
+        "record": "12-11",
+        "owner": "Micky",
+        "color": "#0150b5",
+        "alt": "#9ca0a3"
+      },
+      "home": {
+        "abbr": "PHI",
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "score": 100,
+        "winner": false,
+        "record": "18-8",
+        "owner": "Micky",
+        "color": "#1d428a",
+        "alt": "#e01234"
+      }
+    },
+    {
+      "start": "2026-12-13T01:00Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "score": 116,
+        "winner": true,
+        "record": "14-10",
         "owner": "Ryall",
-        "color": "#008348",
-        "alt": "#ffffff"
+        "color": "#fdb927",
+        "alt": "#1d428a"
+      },
+      "home": {
+        "abbr": "CLE",
+        "name": "Cleveland Cavaliers",
+        "short": "Cavaliers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "score": 106,
+        "winner": false,
+        "record": "10-15",
+        "owner": "Pete",
+        "color": "#860038",
+        "alt": "#bc945c"
+      }
+    },
+    {
+      "start": "2026-12-13T01:30Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "NY",
+        "name": "New York Knicks",
+        "short": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "score": 98,
+        "winner": false,
+        "record": "13-12",
+        "owner": "Pete",
+        "color": "#1d428a",
+        "alt": "#f58426"
+      },
+      "home": {
+        "abbr": "MIA",
+        "name": "Miami Heat",
+        "short": "Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "score": 104,
+        "winner": true,
+        "record": "16-8",
+        "owner": "Pablo",
+        "color": "#98002e",
+        "alt": "#000000"
+      }
+    },
+    {
+      "start": "2026-12-13T02:00Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "MIN",
+        "name": "Minnesota Timberwolves",
+        "short": "Timberwolves",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "score": 131,
+        "winner": true,
+        "record": "19-7",
+        "owner": "Pete",
+        "color": "#266092",
+        "alt": "#79bc43"
+      },
+      "home": {
+        "abbr": "PHX",
+        "name": "Phoenix Suns",
+        "short": "Suns",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "score": 119,
+        "winner": false,
+        "record": "10-14",
+        "owner": "Pablo",
+        "color": "#29127a",
+        "alt": "#e56020"
+      }
+    },
+    {
+      "start": "2026-12-13T02:30Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Nuggets",
+        "short": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "score": 137,
+        "winner": true,
+        "record": "13-10",
+        "owner": "Ryall",
+        "color": "#0e2240",
+        "alt": "#fec524"
+      },
+      "home": {
+        "abbr": "UTAH",
+        "name": "Utah Jazz",
+        "short": "Jazz",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "score": 123,
+        "winner": false,
+        "record": "7-19",
+        "owner": "Ryall",
+        "color": "#4e008e",
+        "alt": "#79a3dc"
+      }
+    },
+    {
+      "start": "2026-12-13T03:00Z",
+      "final": true,
+      "state": "post",
+      "status": "Final",
+      "away": {
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "short": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "score": 121,
+        "winner": true,
+        "record": "15-9",
+        "owner": "Pablo",
+        "color": "#c8102e",
+        "alt": "#fdb927"
+      },
+      "home": {
+        "abbr": "POR",
+        "name": "Portland Trail Blazers",
+        "short": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "score": 114,
+        "winner": false,
+        "record": "15-10",
+        "owner": "Pete",
+        "color": "#e03a3e",
+        "alt": "#000000"
       }
     }
   ],
   "haul": {
     "Pablo": {
-      "wins": 0,
-      "losses": 0
+      "wins": 3,
+      "losses": 2
     },
     "Micky": {
-      "wins": 0,
+      "wins": 2,
       "losses": 1
     },
     "Ryall": {
-      "wins": 1,
-      "losses": 0
+      "wins": 2,
+      "losses": 1
     },
     "Pete": {
-      "wins": 0,
-      "losses": 0
+      "wins": 1,
+      "losses": 3
     },
     "Unpicked": {
       "wins": 0,
-      "losses": 0
+      "losses": 1
     }
   }
 }
