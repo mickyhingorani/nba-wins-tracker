@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-14T02:10:37+00:00",
+  "updated": "2026-12-14T09:40:13+00:00",
   "final": false,
   "players": [
     {
@@ -77,6 +77,83 @@
           "losses": 16,
           "color": "#e31837",
           "alt": "#002b5c"
+        }
+      ]
+    },
+    {
+      "name": "Micky",
+      "wins": 88,
+      "losses": 84,
+      "teams": [
+        {
+          "abbr": "SA",
+          "name": "San Antonio Spurs",
+          "short": "Spurs",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+          "wins": 21,
+          "losses": 5,
+          "color": "#000000",
+          "alt": "#c4ced4"
+        },
+        {
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers",
+          "short": "76ers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+          "wins": 18,
+          "losses": 8,
+          "color": "#1d428a",
+          "alt": "#e01234"
+        },
+        {
+          "abbr": "DAL",
+          "name": "Dallas Mavericks",
+          "short": "Mavericks",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+          "wins": 13,
+          "losses": 10,
+          "color": "#0064b1",
+          "alt": "#bbc4ca"
+        },
+        {
+          "abbr": "ORL",
+          "name": "Orlando Magic",
+          "short": "Magic",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+          "wins": 12,
+          "losses": 11,
+          "color": "#0150b5",
+          "alt": "#9ca0a3"
+        },
+        {
+          "abbr": "IND",
+          "name": "Indiana Pacers",
+          "short": "Pacers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "wins": 10,
+          "losses": 15,
+          "color": "#0c2340",
+          "alt": "#ffd520"
+        },
+        {
+          "abbr": "NO",
+          "name": "New Orleans Pelicans",
+          "short": "Pelicans",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+          "wins": 8,
+          "losses": 18,
+          "color": "#0a2240",
+          "alt": "#b4975a"
+        },
+        {
+          "abbr": "CHA",
+          "name": "Charlotte Hornets",
+          "short": "Hornets",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+          "wins": 6,
+          "losses": 17,
+          "color": "#008ca8",
+          "alt": "#1d1060"
         }
       ]
     },
@@ -160,7 +237,7 @@
     {
       "name": "Pete",
       "wins": 87,
-      "losses": 85,
+      "losses": 86,
       "teams": [
         {
           "abbr": "MIN",
@@ -228,93 +305,16 @@
           "short": "Clippers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
           "wins": 5,
-          "losses": 18,
+          "losses": 19,
           "color": "#12173f",
           "alt": "#c8102e"
-        }
-      ]
-    },
-    {
-      "name": "Micky",
-      "wins": 86,
-      "losses": 84,
-      "teams": [
-        {
-          "abbr": "SA",
-          "name": "San Antonio Spurs",
-          "short": "Spurs",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-          "wins": 20,
-          "losses": 5,
-          "color": "#000000",
-          "alt": "#c4ced4"
-        },
-        {
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers",
-          "short": "76ers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-          "wins": 18,
-          "losses": 8,
-          "color": "#1d428a",
-          "alt": "#e01234"
-        },
-        {
-          "abbr": "DAL",
-          "name": "Dallas Mavericks",
-          "short": "Mavericks",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-          "wins": 13,
-          "losses": 10,
-          "color": "#0064b1",
-          "alt": "#bbc4ca"
-        },
-        {
-          "abbr": "ORL",
-          "name": "Orlando Magic",
-          "short": "Magic",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-          "wins": 12,
-          "losses": 11,
-          "color": "#0150b5",
-          "alt": "#9ca0a3"
-        },
-        {
-          "abbr": "IND",
-          "name": "Indiana Pacers",
-          "short": "Pacers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "wins": 10,
-          "losses": 15,
-          "color": "#0c2340",
-          "alt": "#ffd520"
-        },
-        {
-          "abbr": "NO",
-          "name": "New Orleans Pelicans",
-          "short": "Pelicans",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-          "wins": 7,
-          "losses": 18,
-          "color": "#0a2240",
-          "alt": "#b4975a"
-        },
-        {
-          "abbr": "CHA",
-          "name": "Charlotte Hornets",
-          "short": "Hornets",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-          "wins": 6,
-          "losses": 17,
-          "color": "#008ca8",
-          "alt": "#1d1060"
         }
       ]
     }
   ],
   "unpicked": {
     "wins": 8,
-    "losses": 41,
+    "losses": 42,
     "teams": [
       {
         "abbr": "MIL",
@@ -332,7 +332,7 @@
         "short": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
         "wins": 3,
-        "losses": 20,
+        "losses": 21,
         "color": "#5a2d81",
         "alt": "#6a7a82"
       }
