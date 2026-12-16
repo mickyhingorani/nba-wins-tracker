@@ -1,12 +1,13 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-16T09:40:18+00:00",
+  "updated": "2026-12-16T14:48:34+00:00",
   "games": [
     {
       "start": "2026-12-16T01:00Z",
       "final": true,
       "state": "post",
       "status": "Final",
+      "counts": true,
       "away": {
         "abbr": "SA",
         "name": "San Antonio Spurs",
@@ -37,6 +38,7 @@
       "final": true,
       "state": "post",
       "status": "Final",
+      "counts": true,
       "away": {
         "abbr": "DEN",
         "name": "Denver Nuggets",
