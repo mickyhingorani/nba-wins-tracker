@@ -446,7 +446,7 @@ function games(night, tonight) {
   let lastPane = '<p class="empty">No games were played.</p>';
   if (night && night.games.length)
     lastPane = '<div class="games">' + night.games.map(g =>
-      `<div class="game">${row(g.away, g)}${row(g.home, g)}${g.final ? '' : `<p class="status">${esc(g.status)}</p>`}</div>`).join('') + '</div>';
+      `<div class="game">${row(g.away, g)}${row(g.home, g)}${g.final && g.counts !== false ? '' : `<p class="status">${esc(g.status)}</p>`}</div>`).join('') + '</div>';
 
   // Tonight: the morning's schedule, with tip times
   let tonightPane = '<p class="empty">No games tonight.</p>';

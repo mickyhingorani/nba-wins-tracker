@@ -14,6 +14,7 @@ Test offline:  python3 fetch_standings.py --fixtures some_dir --today 2026-10-26
 
 import argparse
 import json
+import re
 import sys
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
@@ -28,6 +29,8 @@ ROOT = Path(__file__).parent
 PICKS_FILE = ROOT / "picks.json"
 DATA_DIR = ROOT / "data"
 UNPICKED = "Unpicked"
+# Bump when the rules for which games count change: every stored day is then re-fetched once.
+HISTORY_RULES = 2
 
 
 class Source:
@@ -152,13 +155,31 @@ def parse_scoreboard(espn, owners, teams):
             }
         final = bool(status.get("completed"))
         a, h = side["away"], side["home"]
+        counts = counts_toward_standings(ev, final, a, h)
         # Fallback: if ESPN ever omits the winner flag on a final, use the score.
         if final and not (a["winner"] or h["winner"]) and a["score"] is not None and h["score"] is not None:
             a["winner"], h["winner"] = a["score"] > h["score"], h["score"] > a["score"]
         games.append({"start": ev["date"], "final": final, "state": state,
-                      "status": status.get("shortDetail", ""), "away": a, "home": h})
+                      "status": status.get("shortDetail", "") if counts else "Doesn't count in the standings",
+                      "counts": counts, "away": a, "home": h})
     games.sort(key=lambda g: g["start"])
     return games
+
+
+def counts_toward_standings(ev, final, away, home):
+    """False for a game ESPN files as regular season that doesn't count in the standings.
+
+    The NBA Cup championship game is the known case: ESPN tags it season type 2 like any
+    other game, but it's left out of team records (it shows no records at all).
+    The Cup's group games, quarterfinals and semifinals do count, so only the final is skipped.
+    """
+    notes = " ".join(n.get("headline", "") for n in ev["competitions"][0].get("notes", []) or []).lower()
+    if "cup" in notes and re.search(r"\b(final|championship)\b", notes):
+        return False
+    # Backstop: a finished game where neither team carries a season record isn't in the standings.
+    if final and not away["record"] and not home["record"]:
+        return False
+    return True
 
 
 def head_to_head(games, players):
@@ -166,7 +187,7 @@ def head_to_head(games, players):
     out = {}
     for g in games:
         a, h = g["away"], g["home"]
-        if not g["final"] or a["owner"] == h["owner"] or a["owner"] not in players or h["owner"] not in players:
+        if not g["final"] or not g.get("counts", True) or a["owner"] == h["owner"] or a["owner"] not in players or h["owner"] not in players:
             continue
         x, y = sorted((a, h), key=lambda t: players.index(t["owner"]))
         rec = out.setdefault(f'{x["owner"]}|{y["owner"]}', [0, 0])
@@ -177,7 +198,7 @@ def head_to_head(games, players):
 def tally(games, names):
     out = {n: {"wins": 0, "losses": 0} for n in names}
     for g in games:
-        if g["final"]:
+        if g["final"] and g.get("counts", True):
             for t in (g["away"], g["home"]):
                 out[t["owner"]]["wins" if t["winner"] else "losses"] += 1
     return out
@@ -216,6 +237,11 @@ def main():
     days = history.setdefault("days", {})
     h2h_days = history.setdefault("h2h", {})
     player_names = list(picks["players"])
+    # If the counting rules changed since this history was built, rebuild every day once.
+    if history.get("rules") != HISTORY_RULES:
+        days.clear()
+        h2h_days.clear()
+        history["rules"] = HISTORY_RULES
 
     # Season over: once the last regular-season night is recorded and standings are marked
     # final, leave everything exactly as it is.
