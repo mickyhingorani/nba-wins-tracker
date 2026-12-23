@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated": "2026-12-22T17:39:58+00:00",
+  "updated": "2026-12-23T09:40:15+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
-      "wins": 118,
-      "losses": 85,
+      "wins": 119,
+      "losses": 86,
       "teams": [
         {
           "abbr": "HOU",
@@ -54,7 +54,7 @@
           "short": "Thunder",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
           "wins": 15,
-          "losses": 13,
+          "losses": 14,
           "color": "#007ac1",
           "alt": "#ef3b24"
         },
@@ -73,7 +73,7 @@
           "name": "Washington Wizards",
           "short": "Wizards",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-          "wins": 10,
+          "wins": 11,
           "losses": 19,
           "color": "#e31837",
           "alt": "#002b5c"
@@ -82,7 +82,7 @@
     },
     {
       "name": "Micky",
-      "wins": 105,
+      "wins": 106,
       "losses": 98,
       "teams": [
         {
@@ -110,7 +110,7 @@
           "name": "Dallas Mavericks",
           "short": "Mavericks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-          "wins": 16,
+          "wins": 17,
           "losses": 11,
           "color": "#0064b1",
           "alt": "#bbc4ca"
@@ -160,7 +160,7 @@
     {
       "name": "Ryall",
       "wins": 104,
-      "losses": 96,
+      "losses": 98,
       "teams": [
         {
           "abbr": "LAL",
@@ -198,7 +198,7 @@
           "short": "Warriors",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
           "wins": 15,
-          "losses": 13,
+          "losses": 14,
           "color": "#fdb927",
           "alt": "#1d428a"
         },
@@ -208,7 +208,7 @@
           "short": "Raptors",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
           "wins": 12,
-          "losses": 16,
+          "losses": 17,
           "color": "#d91244",
           "alt": "#000000"
         },
@@ -236,7 +236,7 @@
     },
     {
       "name": "Pete",
-      "wins": 98,
+      "wins": 99,
       "losses": 105,
       "teams": [
         {
@@ -250,6 +250,16 @@
           "alt": "#79bc43"
         },
         {
+          "abbr": "DET",
+          "name": "Detroit Pistons",
+          "short": "Pistons",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+          "wins": 17,
+          "losses": 12,
+          "color": "#1d428a",
+          "alt": "#c8102e"
+        },
+        {
           "abbr": "POR",
           "name": "Portland Trail Blazers",
           "short": "Trail Blazers",
@@ -258,16 +268,6 @@
           "losses": 12,
           "color": "#e03a3e",
           "alt": "#000000"
-        },
-        {
-          "abbr": "DET",
-          "name": "Detroit Pistons",
-          "short": "Pistons",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-          "wins": 16,
-          "losses": 12,
-          "color": "#1d428a",
-          "alt": "#c8102e"
         },
         {
           "abbr": "NY",
