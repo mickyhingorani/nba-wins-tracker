@@ -1,19 +1,19 @@
 {
   "date": "2026-12-25",
-  "updated": "2026-12-25T09:40:15+00:00",
+  "updated": "2026-12-25T17:23:04+00:00",
   "games": [
     {
       "start": "2026-12-25T17:00Z",
       "final": false,
-      "state": "pre",
-      "status": "12/25 - 12:00 PM EST",
+      "state": "in",
+      "status": "5:57 - 1st",
       "counts": true,
       "away": {
         "abbr": "SA",
         "name": "San Antonio Spurs",
         "short": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": null,
+        "score": 8,
         "winner": false,
         "record": "26-6",
         "owner": "Micky",
@@ -25,7 +25,7 @@
         "name": "New York Knicks",
         "short": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "score": null,
+        "score": 12,
         "winner": false,
         "record": "15-15",
         "owner": "Pete",
