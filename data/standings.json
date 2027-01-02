@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
-  "updated": "2027-01-01T18:29:22+00:00",
+  "updated": "2027-01-02T09:40:10+00:00",
   "final": false,
   "players": [
     {
       "name": "Pablo",
       "wins": 134,
-      "losses": 103,
+      "losses": 105,
       "teams": [
         {
           "abbr": "HOU",
@@ -14,7 +14,7 @@
           "short": "Rockets",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
           "wins": 22,
-          "losses": 11,
+          "losses": 12,
           "color": "#ce0e2d",
           "alt": "#000000"
         },
@@ -74,7 +74,7 @@
           "short": "Wizards",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
           "wins": 12,
-          "losses": 22,
+          "losses": 23,
           "color": "#e31837",
           "alt": "#002b5c"
         }
@@ -82,15 +82,15 @@
     },
     {
       "name": "Micky",
-      "wins": 127,
-      "losses": 110,
+      "wins": 130,
+      "losses": 111,
       "teams": [
         {
           "abbr": "SA",
           "name": "San Antonio Spurs",
           "short": "Spurs",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-          "wins": 30,
+          "wins": 31,
           "losses": 6,
           "color": "#000000",
           "alt": "#c4ced4"
@@ -100,7 +100,7 @@
           "name": "Philadelphia 76ers",
           "short": "76ers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-          "wins": 22,
+          "wins": 23,
           "losses": 12,
           "color": "#1d428a",
           "alt": "#e01234"
@@ -110,7 +110,7 @@
           "name": "Dallas Mavericks",
           "short": "Mavericks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-          "wins": 20,
+          "wins": 21,
           "losses": 11,
           "color": "#0064b1",
           "alt": "#bbc4ca"
@@ -121,7 +121,7 @@
           "short": "Magic",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
           "wins": 18,
-          "losses": 15,
+          "losses": 16,
           "color": "#0150b5",
           "alt": "#9ca0a3"
         },
@@ -159,9 +159,19 @@
     },
     {
       "name": "Ryall",
-      "wins": 123,
-      "losses": 111,
+      "wins": 125,
+      "losses": 112,
       "teams": [
+        {
+          "abbr": "BOS",
+          "name": "Boston Celtics",
+          "short": "Celtics",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+          "wins": 26,
+          "losses": 8,
+          "color": "#008348",
+          "alt": "#ffffff"
+        },
         {
           "abbr": "LAL",
           "name": "Los Angeles Lakers",
@@ -171,16 +181,6 @@
           "losses": 8,
           "color": "#552583",
           "alt": "#fdb927"
-        },
-        {
-          "abbr": "BOS",
-          "name": "Boston Celtics",
-          "short": "Celtics",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-          "wins": 25,
-          "losses": 8,
-          "color": "#008348",
-          "alt": "#ffffff"
         },
         {
           "abbr": "DEN",
@@ -207,7 +207,7 @@
           "name": "Toronto Raptors",
           "short": "Raptors",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-          "wins": 14,
+          "wins": 15,
           "losses": 19,
           "color": "#d91244",
           "alt": "#000000"
@@ -228,7 +228,7 @@
           "short": "Jazz",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
           "wins": 9,
-          "losses": 25,
+          "losses": 26,
           "color": "#4e008e",
           "alt": "#79a3dc"
         }
@@ -236,8 +236,8 @@
     },
     {
       "name": "Pete",
-      "wins": 112,
-      "losses": 123,
+      "wins": 113,
+      "losses": 124,
       "teams": [
         {
           "abbr": "MIN",
@@ -254,7 +254,7 @@
           "name": "Detroit Pistons",
           "short": "Pistons",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-          "wins": 20,
+          "wins": 21,
           "losses": 13,
           "color": "#1d428a",
           "alt": "#c8102e"
@@ -305,7 +305,7 @@
           "short": "Clippers",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
           "wins": 6,
-          "losses": 27,
+          "losses": 28,
           "color": "#12173f",
           "alt": "#c8102e"
         }
@@ -314,7 +314,7 @@
   ],
   "unpicked": {
     "wins": 9,
-    "losses": 58,
+    "losses": 59,
     "teams": [
       {
         "abbr": "MIL",
@@ -322,7 +322,7 @@
         "short": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
         "wins": 5,
-        "losses": 30,
+        "losses": 31,
         "color": "#00471b",
         "alt": "#eee1c6"
       },
